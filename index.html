@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Pranali Saree’s — Luxury Collection</title>
+<link rel="icon" type="image/jpeg" href="logo.jpg">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+:root{
+  --maroon:#6b0f1a;
+  --gold:#d4a759;
+  --light:#fff7f6;
+  --muted:#f5e9e8;
+}
+*{box-sizing:border-box}
+body{
+  margin:0; font-family:'Poppins',sans-serif; background:var(--muted); color:#222;
+}
+.topbar{
+  display:flex; justify-content:space-between; align-items:center;
+  padding:16px 24px; background:linear-gradient(90deg,var(--maroon),#3b0b11);
+  color:var(--light); position:sticky; top:0; z-index:40;
+}
+.brand{
+  display:flex; align-items:center; gap:14px;
+}
+.brand img{ 
+  width:90px; height:90px; 
+  border-radius:12px; 
+  border:2px solid var(--gold); 
+  background:#fff;
+  object-fit:contain;
+  box-shadow:0 0 10px rgba(0,0,0,0.25);
+}
+.brand h1{ margin:0; font-size:22px; letter-spacing:1px; color:var(--light); }
+.actions{ display:flex; gap:12px; align-items:center; }
+.cart-btn{
+  background:var(--gold); color:#111; padding:8px 12px; border-radius:28px; font-weight:700;
+  border:none; cursor:pointer;
+}
+section{padding:60px 20px;}
+h2.title{color:var(--maroon); text-align:center; font-size:32px; margin-bottom:20px;}
+.product-card{
+  background:white; border-radius:12px; overflow:hidden; 
+  box-shadow:0 5px 15px rgba(0,0,0,0.1);
+  transition:transform .2s;
+}
+.product-card:hover{transform:translateY(-4px);}
+.buy-btn{
+  display:block; background:var(--maroon); color:white; text-align:center; 
+  padding:10px 0; text-decoration:none; font-weight:600; 
+  border-radius:0 0 12px 12px;
+}
+.buy-btn:hover{background:#500c14;}
+footer{
+  background:#3b0b11; color:white; text-align:center; padding:30px 20px;
+}
+footer a{color:var(--gold); text-decoration:none;}
+</style>
+</head>
+<body>
+
+<!-- Topbar -->
+<div class="topbar">
+  <div class="brand">
+    <img src="logo.jpg" alt="Pranali Saree’s Logo">
+    <div>
+      <h1>PRANALI SAREE’S</h1>
+      <div style="font-size:13px;color:#ffdedd">Luxury • Bridal • Designer</div>
+    </div>
+  </div>
+
+  <div class="actions">
+    <a href="https://wa.me/919833281746" target="_blank" style="text-decoration:none;">
+      <button style="background:var(--gold);color:#111;padding:8px 12px;border-radius:28px;font-weight:700;border:none;cursor:pointer;">WhatsApp</button>
+    </a>
+  </div>
+</div>
+
+<!-- Hero Section -->
+<section style="text-align:center; background:white;">
+  <h2 style="color:var(--maroon); font-size:34px;">Welcome to Pranali Saree’s</h2>
+  <p style="max-width:600px; margin:auto; color:#555;">Explore our luxurious, bridal and designer saree collections — handcrafted with elegance, tradition, and timeless Indian artistry.</p>
+</section>
+
+<!-- Product Section -->
+<section>
+  <h2 class="title">Our Featured Collection</h2>
+  <div style="display:grid; grid-template-columns:repeat(auto-fit,minmax(250px,1fr)); gap:20px; max-width:1100px; margin:auto;">
+    
+    <div class="product-card">
+      <img src="https://i.postimg.cc/QMHcpCYs/kerala-saree.jpg" style="width:100%; height:300px; object-fit:cover;">
+      <div style="padding:14px;">
+        <h4 style="margin:0; color:var(--maroon);">Kerala Saree</h4>
+        <p style="margin:6px 0; color:#777;">Pure cotton saree</p>
+        <strong style="color:var(--gold); font-size:18px;">₹999</strong>
+      </div>
+      <a href="https://wa.me/919833281746?text=Hello%20Pranali%20Saree%E2%80%99s%2C%20I%20want%20to%20order%20the%20Kerala%20Saree%20(₹999)." target="_blank" class="buy-btn">Buy Now on WhatsApp</a>
+    </div>
+
+    <div class="product-card">
+      <img src="https://i.postimg.cc/Z5yTphF4/holi-saree.jpg" style="width:100%; height:300px; object-fit:cover;">
+      <div style="padding:14px;">
+        <h4 style="margin:0; color:var(--maroon);">Holi Saree</h4>
+        <p style="margin:6px 0; color:#777;">Vibrant festive saree</p>
+        <strong style="color:var(--gold); font-size:18px;">₹999</strong>
+      </div>
+      <a href="https://wa.me/919833281746?text=Hello%20Pranali%20Saree%E2%80%99s%2C%20I%20want%20to%20order%20the%20Holi%20Saree%20(₹999)." target="_blank" class="buy-btn">Buy Now on WhatsApp</a>
+    </div>
+
+    <div class="product-card">
+      <img src="https://i.postimg.cc/3W5tqp6z/Whats-App-Image-2025-11-07-at-18-47-11.jpg" style="width:100%; height:300px; object-fit:cover;">
+      <div style="padding:14px;">
+        <h4 style="margin:0; color:var(--maroon);">Ajarka Sadi Lehariya</h4>
+        <p style="margin:6px 0; color:#777;">Silk saree with elegant design</p>
+        <strong style="color:var(--gold); font-size:18px;">₹1,199</strong>
+      </div>
+      <a href="https://wa.me/919833281746?text=Hello%20Pranali%20Saree%E2%80%99s%2C%20I%20want%20to%20order%20the%20Ajarka%20Sadi%20Lehariya%20(₹1,199)." target="_blank" class="buy-btn">Buy Now on WhatsApp</a>
+    </div>
+
+    <div class="product-card">
+      <img src="https://i.postimg.cc/Wzh4yqr6/mandana.jpg" style="width:100%; height:300px; object-fit:cover;">
+      <div style="padding:14px;">
+        <h4 style="margin:0; color:var(--maroon);">Mandana Saree</h4>
+        <p style="margin:6px 0; color:#777;">Free readymade blouse included</p>
+        <strong style="color:var(--gold); font-size:18px;">₹1,499</strong>
+      </div>
+      <a href="https://wa.me/919833281746?text=Hello%20Pranali%20Saree%E2%80%99s%2C%20I%20want%20to%20order%20the%20Mandana%20Saree%20(₹1,499)." target="_blank" class="buy-btn">Buy Now on WhatsApp</a>
+    </div>
+
+    <div class="product-card">
+      <img src="https://i.postimg.cc/MGHKHj3J/mauli-saree.jpg" style="width:100%; height:300px; object-fit:cover;">
+      <div style="padding:14px;">
+        <h4 style="margin:0; color:var(--maroon);">Mauli Saree</h4>
+        <p style="margin:6px 0; color:#777;">Chandrakon sadi with pink and green</p>
+        <strong style="color:var(--gold); font-size:18px;">₹1,199</strong>
+      </div>
+      <a href="https://wa.me/919833281746?text=Hello%20Pranali%20Saree%E2%80%99s%2C%20I%20want%20to%20order%20the%20Mauli%20Saree%20(₹1,199)." target="_blank" class="buy-btn">Buy Now on WhatsApp</a>
+    </div>
+
+  </div>
+</section>
+
+<!-- About Us Section -->
+<section style="background:white; text-align:center;">
+  <h2 class="title">About Us</h2>
+  <p style="max-width:800px; margin:auto; color:#555; font-size:16px; line-height:1.8;">
+    At <strong>Pranali Saree’s</strong>, we believe every saree tells a story — of grace, heritage, and timeless beauty. 
+    Based in the heart of Mumbai, our boutique offers a stunning range of bridal, festive, and traditional sarees crafted with love and authenticity. 
+    Each piece celebrates Indian craftsmanship and empowers every woman to shine with elegance.
+  </p>
+</section>
+
+<!-- Contact Section -->
+<section style="background:var(--muted); text-align:center;">
+  <h2 class="title">Contact Us</h2>
+  <p style="font-size:16px; color:#333;">📍 <strong>Address:</strong> Pranali Saree’s, Dharavi - 400017</p>
+  <p style="font-size:16px; color:#333;">📞 <strong>Phone:</strong> +91 98332 81746</p>
+  <p style="font-size:16px; color:#333;">📧 <strong>Email:</strong> <a href="mailto:vkamblepranali@gmail.com">vkamblepranali@gmail.com</a></p>
+  <a href="https://wa.me/919833281746" target="_blank" style="text-decoration:none;">
+    <button style="background:var(--maroon); color:white; border:none; padding:12px 24px; border-radius:8px; font-size:16px; margin-top:10px; cursor:pointer;">
+      💬 Chat on WhatsApp
+    </button>
+  </a>
+</section>
+
+<!-- Footer -->
+<footer>
+  © 2025 Pranali Saree’s. All rights reserved. | Designed with ❤️ for Indian tradition.
+</footer>
+
+</body>
+</html>
+
